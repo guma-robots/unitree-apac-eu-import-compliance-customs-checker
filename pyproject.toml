@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-apac-eu-import-compliance-customs-checker"
+version = "1.0.0"
+description = "Zero-dependency Python import compliance checker for Unitree robots across CE/UKCA/FCC/KC/PSE/TELEC/IMDA/RCM, UN38.3, IP67 vs B2-Ex, and 48-pt pre-shipment audit"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "ce-ukca", "kc-pse-telec", "imda-rcm", "un383", "atex-ex", "ip67", "customs-compliance", "robotics", "python"]
+
+[project.scripts]
+unitree-import-audit = "unitree_import_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

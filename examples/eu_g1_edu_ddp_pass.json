@@ -1,0 +1,22 @@
+{
+  "shipment_id": "eu_munich_go2_edu_ddp_pass",
+  "destination_region": "eu",
+  "incoterm": "DDP",
+  "platform_variant": "go2_edu",
+  "site_zone_class": "general_indoor",
+  "duty_rate_mode": "user_broker_quote",
+  "user_duty_vat_pct": 19.0,
+  "certifications": {
+    "ce_machinery_doc": true,
+    "ce_red_radio": true,
+    "eori_ready": true
+  },
+  "battery_shipping_mode": "installed_pi967",
+  "battery_wh": 295.0,
+  "battery_soc_pct": 27.0,
+  "un383_test_summary": true,
+  "msds_current_year": true,
+  "preowned_unit": true,
+  "pre_shipment_48pt_video_ok": true,
+  "serial_match_confirmed": true
+}

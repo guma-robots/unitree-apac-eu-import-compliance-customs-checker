@@ -1,0 +1,21 @@
+{
+  "shipment_id": "jp_plant_b2_ip67_reject",
+  "destination_region": "jp",
+  "incoterm": "CIF",
+  "platform_variant": "b2_ip67",
+  "site_zone_class": "zone_1",
+  "duty_rate_mode": "custom_quote_only",
+  "user_duty_vat_pct": null,
+  "certifications": {
+    "telec_giteki_rf": true,
+    "pse_charger_adapter": false
+  },
+  "battery_shipping_mode": "standalone_pi965",
+  "battery_wh": 2250.0,
+  "battery_soc_pct": 48.0,
+  "un383_test_summary": false,
+  "msds_current_year": false,
+  "preowned_unit": true,
+  "pre_shipment_48pt_video_ok": false,
+  "serial_match_confirmed": false
+}
