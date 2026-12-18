@@ -6,6 +6,19 @@
 
 ---
 
+
+<!-- R48_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_coca_cola_baku_show.webp" alt="International Unitree robot export showcase 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_illumina_ciie_show.webp" alt="Global exhibition Unitree deployment 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-apac-eu-import-compliance-customs-checker.git && cd unitree-apac-eu-import-compliance-customs-checker && PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-apac-eu-import-compliance-customs-checker"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R48_2026_VISUAL_HERO:END -->
 ## No Fabricated Duty Tables or Catalog Quotes
 
 This checker embeds zero hardcoded country tariff schedules or vendor pricing. By default (`duty_rate_mode: "custom_quote_only"`), duty/VAT stays `null` until your freight forwarder or broker enters a verified landed rate (`user_broker_quote`).
