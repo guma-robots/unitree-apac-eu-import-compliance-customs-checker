@@ -1,5 +1,11 @@
 # unitree-apac-eu-import-compliance-customs-checker
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) — live Shanghai bench-test video & battery health logs
+> **Custom Enterprise Dev & Shanghai Tech Tour**: [**APAC/EU Export & Custom Integration Dev**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 **Zero-dependency Python 3.9+ cross-border import compliance checker for Unitree robots across `CE / UKCA / FCC / KC / PSE / TELEC / IMDA / RCM`, `UN38.3` battery Class 9 air-freight gates, standard `B2 IP67` vs certified `B2-Ex` hazardous-zone blocking, and pre-shipment 48-point inspection video verification.**
 
 [中文说明 (README_zh.md)](README_zh.md) · [Bilingual Import Matrix](https://guma-robots.github.io/unitree-apac-eu-import-compliance-customs-checker/) · [GitHub Pages Guide](docs/IMPORT_COMPLIANCE_GATES_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) · [JiFuBao 48-Pt Video Verification](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-apac-eu-import-compliance-customs-checker)
