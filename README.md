@@ -1,9 +1,16 @@
 # unitree-apac-eu-import-compliance-customs-checker
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) — live Shanghai bench-test video & battery health logs
-> **Custom Enterprise Dev & Shanghai Tech Tour**: [**APAC/EU Export & Custom Integration Dev**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-apac-eu-import-compliance-customs-checker)
+> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | CN `400-160-6010` / Used `400-110-1606`
+> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker)
+> **Custom Dev & Shanghai Showroom**: [**APAC / EU EXW-DDP Export & Fleet Commissioning**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-apac-eu-import-compliance-customs-checker)
+
+| Quick Spec | Verified Engineering Scope |
+|---|---|
+| **Target Hardware** | Unitree G1 / R1 / Go2 / B2 / H2-X international shipments *(B2/B2-W standard IP67 != B2-Ex)* |
+| **Core Stack** | CE, UKCA, TELEC, KC, UN38.3 & customs readiness checklist |
+| **Local Verification** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 **Zero-dependency Python 3.9+ cross-border import compliance checker for Unitree robots across `CE / UKCA / FCC / KC / PSE / TELEC / IMDA / RCM`, `UN38.3` battery Class 9 air-freight gates, standard `B2 IP67` vs certified `B2-Ex` hazardous-zone blocking, and pre-shipment 48-point inspection video verification.**
